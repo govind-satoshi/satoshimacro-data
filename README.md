@@ -35,18 +35,18 @@ Daily Bitcoin and Ethereum cycle scores from the SatoshiMacro Model (a 48-signal
 
 Source and live charts: [satoshimacro.com](https://satoshimacro.com/). Methodology: [SatoshiMacro Model](https://satoshimacro.com/tools/crypto/satoshimacro-model/).
 
-Latest reading (2026-12-01): Bitcoin SMM **24.3** (Accumulation), Ethereum SMM **23.8** (Accumulation), Altcoin Season Index **56** (Lean alt).
+Latest reading (2026-12-01): Bitcoin SMM **24.8** (Accumulation), Ethereum SMM **24** (Accumulation), Altcoin Season Index **52** (Lean alt).
 
 ## Files
 
 | File | Rows | Description |
 |---|---|---|
-| `data/smm_btc_daily.csv` | 5082 | Daily Bitcoin SMM score since 2013-01-01: calibrated score, raw composite, zone, and the six tier scores |
-| `data/smm_eth_daily.csv` | 3985 | Daily Ethereum SMM score since 2016-01-01, same columns |
+| `data/smm_btc_daily.csv` | 5083 | Daily Bitcoin SMM score since 2013-01-01: calibrated score, raw composite, zone, and the six tier scores |
+| `data/smm_eth_daily.csv` | 3986 | Daily Ethereum SMM score since 2016-01-01, same columns |
 | `data/smm_btc_signals_latest.csv` | 48 | Latest percentile score (0-100) for each of the Bitcoin model's signals |
-| `data/altcoin_season_index_monthly.csv` | 107 | Month-end Altcoin Season Index: share of the top 50 coins (point-in-time, stablecoins excluded) that beat Bitcoin over 90 days |
-| `data/mstr_mnav_daily.csv` | 1583 | Daily mNAV of Strategy (MSTR) since 2020-08-11: market value divided by the value of its Bitcoin, with the Bitcoin held and the estimated share count behind each day |
-| `data/bmnr_mnav_daily.csv` | 256 | Daily mNAV of BitMine (BMNR) since 2025-11-20: market value divided by Ether, Bitcoin and cash, plus an Ether-only multiple |
+| `data/altcoin_season_index_monthly.csv` | 108 | Month-end Altcoin Season Index: share of the top 50 coins (point-in-time, stablecoins excluded) that beat Bitcoin over 90 days |
+| `data/mstr_mnav_daily.csv` | 1584 | Daily mNAV of Strategy (MSTR) since 2020-08-11: market value divided by the value of its Bitcoin, with the Bitcoin held and the estimated share count behind each day |
+| `data/bmnr_mnav_daily.csv` | 257 | Daily mNAV of BitMine (BMNR) since 2025-11-20: market value divided by Ether, Bitcoin and cash, plus an Ether-only multiple |
 | `data/strc_dividend_rate_history.csv` | 9 | Every stated dividend rate of Strategy's STRC preferred share, with the date it applied from and the Form 8-K that announced it |
 | `data/latest.json` | 1 | Latest readings with links to the live pages |
 
@@ -54,7 +54,7 @@ Latest reading (2026-12-01): Bitcoin SMM **24.3** (Accumulation), Ethereum SMM *
 
 mNAV is a company's market value divided by the value of the crypto it holds. Holdings come from each company's weekly Form 8-K on SEC EDGAR. Share counts start from the cover of each 10-Q and 10-K; for Strategy, shares sold under its at-the-market programme (reported in the same weekly filings) are added between covers, and for BitMine the count is interpolated between covers and marked provisional after the latest one. Prices are daily closes and are not included in these files. Live charts and method: [MSTR mNAV](https://satoshimacro.com/tools/crypto/treasuries/mstr-mnav/), [BMNR mNAV](https://satoshimacro.com/tools/crypto/treasuries/bmnr-mnav/), [STRC dividend rate and yield](https://satoshimacro.com/tools/crypto/treasuries/strc-yield/).
 
-Latest (2026-12-01): Strategy mNAV **0.688** on 2026-11-27, BitMine mNAV **0.8277** on 2026-11-27, STRC stated rate **12%**.
+Latest (2026-12-01): Strategy mNAV **0.6737** on 2026-11-30, BitMine mNAV **0.8015** on 2026-11-30, STRC stated rate **12%**.
 
 ## Zones
 
