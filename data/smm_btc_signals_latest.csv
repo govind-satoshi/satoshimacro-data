@@ -1,38 +1,38 @@
 key,tier,name,score_0_100,raw_reading
 four_year_cycle,timing,4-Year Halving Cycle,20,960 days post-halving
-drawdown_from_ath,timing,Drawdown from ATH,25.3,-64.7%
+drawdown_from_ath,timing,Drawdown from ATH,26.9,-63.1%
 days_since_ath,timing,Days Since ATH,27.1,480 days
-profitable_days,timing,Profitable Days (1Y),1,0.3%
-quarterly_return,timing,Quarterly Return (90D),4.9,-39.5%
-mayer_multiple,valuation,Mayer Multiple,3.6,0.6567090556195055
-pi_cycle_top,valuation,Pi Cycle Top,36.1,0.5131360213943973
-two_year_ma_mult,valuation,2-Year MA Multiplier,1.4,0.5000370880266459
-two_hundred_week_dist,valuation,200-Week MA Distance,0,0.6430831207079343
-power_law_deviation,valuation,Power Law Deviation,0,0.35205919686907994
-golden_ratio_mult,valuation,Golden Ratio Multiplier,7.8,0.12623365886131008
-rainbow_position,valuation,Rainbow Chart Position,0,0.27330784695506194
-risk_metric,valuation,Bitcoin Risk Metric,0,-0.4533843060898761
-mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0,0.6629745613080731
-pi_cycle_bottom,valuation,Pi Cycle Bottom,23.8,1.1665524045734283
-puell_multiple,miner,Puell Multiple,9.4,0.624
+profitable_days,timing,Profitable Days (1Y),1.7,0.5%
+quarterly_return,timing,Quarterly Return (90D),6,-36.8%
+mayer_multiple,valuation,Mayer Multiple,5.1,0.6849421570423941
+pi_cycle_top,valuation,Pi Cycle Top,36.1,0.5132187454909937
+two_year_ma_mult,valuation,2-Year MA Multiplier,1.5,0.5215930429743747
+two_hundred_week_dist,valuation,200-Week MA Distance,0.1,0.6708121353340343
+power_law_deviation,valuation,Power Law Deviation,0,0.3672468672436773
+golden_ratio_mult,valuation,Golden Ratio Multiplier,9.9,0.13166907710655537
+rainbow_position,valuation,Rainbow Chart Position,0,0.2824790498899802
+risk_metric,valuation,Bitcoin Risk Metric,0,-0.43504190022003963
+mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.1,0.6915614289978596
+pi_cycle_bottom,valuation,Pi Cycle Bottom,23.8,1.1667077788988645
+puell_multiple,miner,Puell Multiple,11.2,0.6509
 hash_ribbons,miner,Hash Ribbons,15,capitulation
 fee_share_anomaly,miner,Miner Fee Share %,64.4,2.27
-stock_to_flow_dev,miner,Stock-to-Flow Deviation,0,0.04143729827090549
+stock_to_flow_dev,miner,Stock-to-Flow Deviation,0,0.043224884088714464
 hashrate_pct_of_peak,miner,Hashrate (% of 365D high),32.2,80.4%
 difficulty_adjustment,miner,Difficulty Adjustment %,74.1,7.61%
 fear_greed,sentiment,Fear & Greed Index,0.3,8
 google_trends_btc,sentiment,Google Trends: bitcoin,49.6,12
 google_trends_buy,sentiment,Google Trends: buy bitcoin,15.4,3
 google_trends_tax,sentiment,Google Trends: bitcoin tax,31.6,6
-funding_rate,sentiment,Funding Rate (aggregate),1.1,-0.0253
+funding_rate,sentiment,Funding Rate (aggregate),7.1,-0.0151
 open_interest,sentiment,Open Interest (USD),51.8,21.186
-coinbase_premium,sentiment,Coinbase Premium,20.8,-0.1137
-deribit_pcr_inverse,sentiment,Deribit P/C (inverse),31.7,0.7478
-dvol_implied_vol,sentiment,BTC DVOL (30D IV),88.7,95.91
+coinbase_premium,sentiment,Coinbase Premium,22.3,-0.1029
+deribit_pcr_inverse,sentiment,Deribit P/C (inverse),22,0.8565
+dvol_implied_vol,sentiment,BTC DVOL (30D IV),79,87.14
 venue_spread,sentiment,Bybit-Binance Basis,12.3,0.1446
-futures_basis_3m,sentiment,3M Futures Basis,11.4,-0.5%
-btc_dominance_inverse,rotation,BTC Dominance (inverse),61.3,54.38
-altcoin_season,rotation,Altcoin Season Index,89.6,70
+futures_basis_3m,sentiment,3M Futures Basis,16.7,1.4%
+btc_dominance_inverse,rotation,BTC Dominance (inverse),62.6,53.68
+altcoin_season,rotation,Altcoin Season Index,84.9,66
 mstr_price,rotation,MSTR (Strategy),74.3,64.4
 coin_price,rotation,COIN (Coinbase),25.4,91.32
 ibit_aum,rotation,IBIT AUM Trajectory,29.1,$32.2B
