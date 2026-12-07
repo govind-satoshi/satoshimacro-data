@@ -35,7 +35,7 @@ Daily Bitcoin and Ethereum cycle scores from the SatoshiMacro Model (a 48-signal
 
 Source and live charts: [satoshimacro.com](https://satoshimacro.com/). Methodology: [SatoshiMacro Model](https://satoshimacro.com/tools/crypto/satoshimacro-model/).
 
-Latest reading (2026-12-07): Bitcoin SMM **23.4** (Accumulation), Ethereum SMM **24.3** (Accumulation), Altcoin Season Index **64** (Lean alt).
+Latest reading (2026-12-08): Bitcoin SMM **22.1** (Accumulation), Ethereum SMM **25.3** (Accumulation), Altcoin Season Index **64** (Lean alt).
 
 ## Files
 
@@ -54,7 +54,7 @@ Latest reading (2026-12-07): Bitcoin SMM **23.4** (Accumulation), Ethereum SMM *
 
 mNAV is a company's market value divided by the value of the crypto it holds. Holdings come from each company's weekly Form 8-K on SEC EDGAR. Share counts start from the cover of each 10-Q and 10-K; for Strategy, shares sold under its at-the-market programme (reported in the same weekly filings) are added between covers, and for BitMine the count is interpolated between covers and marked provisional after the latest one. Prices are daily closes and are not included in these files. Live charts and method: [MSTR mNAV](https://satoshimacro.com/tools/crypto/treasuries/mstr-mnav/), [BMNR mNAV](https://satoshimacro.com/tools/crypto/treasuries/bmnr-mnav/), [STRC dividend rate and yield](https://satoshimacro.com/tools/crypto/treasuries/strc-yield/).
 
-Latest (2026-12-07): Strategy mNAV **0.7159** on 2026-12-04, BitMine mNAV **0.8551** on 2026-12-04, STRC stated rate **12%**.
+Latest (2026-12-08): Strategy mNAV **0.7159** on 2026-12-04, BitMine mNAV **0.8551** on 2026-12-04, STRC stated rate **12%**.
 
 ## Zones
 
