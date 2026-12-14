@@ -35,14 +35,14 @@ Daily Bitcoin and Ethereum cycle scores from the SatoshiMacro Model (a 48-signal
 
 Source and live charts: [satoshimacro.com](https://satoshimacro.com/). Methodology: [SatoshiMacro Model](https://satoshimacro.com/tools/crypto/satoshimacro-model/).
 
-Latest reading (2026-12-14): Bitcoin SMM **20.6** (Accumulation), Ethereum SMM **22.9** (Accumulation), Altcoin Season Index **70** (Lean alt).
+Latest reading (2026-12-14): Bitcoin SMM **20.8** (Accumulation), Ethereum SMM **23.8** (Accumulation), Altcoin Season Index **76** (Altcoin Season).
 
 ## Files
 
 | File | Rows | Description |
 |---|---|---|
-| `data/smm_btc_daily.csv` | 5095 | Daily Bitcoin SMM score since 2013-01-01: calibrated score, raw composite, zone, and the six tier scores |
-| `data/smm_eth_daily.csv` | 4000 | Daily Ethereum SMM score since 2016-01-01, same columns |
+| `data/smm_btc_daily.csv` | 5096 | Daily Bitcoin SMM score since 2013-01-01: calibrated score, raw composite, zone, and the six tier scores |
+| `data/smm_eth_daily.csv` | 4001 | Daily Ethereum SMM score since 2016-01-01, same columns |
 | `data/smm_btc_signals_latest.csv` | 48 | Latest percentile score (0-100) for each of the Bitcoin model's signals |
 | `data/altcoin_season_index_monthly.csv` | 108 | Month-end Altcoin Season Index: share of the top 50 coins (point-in-time, stablecoins excluded) that beat Bitcoin over 90 days |
 | `data/mstr_mnav_daily.csv` | 1593 | Daily mNAV of Strategy (MSTR) since 2020-08-11: market value divided by the value of its Bitcoin, with the Bitcoin held and the estimated share count behind each day |
