@@ -1,49 +1,49 @@
 key,tier,name,score_0_100,raw_reading
 four_year_cycle,timing,4-Year Halving Cycle,17.8,969 days post-halving
-drawdown_from_ath,timing,Drawdown from ATH,27.1,-62.9%
+drawdown_from_ath,timing,Drawdown from ATH,26.6,-63.4%
 days_since_ath,timing,Days Since ATH,26.5,489 days
-profitable_days,timing,Profitable Days (1Y),1.7,0.5%
-quarterly_return,timing,Quarterly Return (90D),6.8,-35.1%
-mayer_multiple,valuation,Mayer Multiple,6.3,0.7004463035049137
-pi_cycle_top,valuation,Pi Cycle Top,34.7,0.507880443500863
-two_year_ma_mult,valuation,2-Year MA Multiplier,1.5,0.5296599517548672
-two_hundred_week_dist,valuation,200-Week MA Distance,0.1,0.6741414800307449
-power_law_deviation,valuation,Power Law Deviation,0,0.36703226876944234
-golden_ratio_mult,valuation,Golden Ratio Multiplier,11.1,0.1345739378262446
-rainbow_position,valuation,Rainbow Chart Position,0,0.2823521241320939
-risk_metric,valuation,Bitcoin Risk Metric,0,-0.43529575173581225
-mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.1,0.6947320616364374
-pi_cycle_bottom,valuation,Pi Cycle Bottom,24.2,1.1720425812309072
-puell_multiple,miner,Puell Multiple,12.8,0.6655
+profitable_days,timing,Profitable Days (1Y),1,0.3%
+quarterly_return,timing,Quarterly Return (90D),6.4,-36.0%
+mayer_multiple,valuation,Mayer Multiple,5.6,0.6902392677897156
+pi_cycle_top,valuation,Pi Cycle Top,34.7,0.5078503996510589
+two_year_ma_mult,valuation,2-Year MA Multiplier,1.5,0.5219204547380503
+two_hundred_week_dist,valuation,200-Week MA Distance,0,0.6642884195934534
+power_law_deviation,valuation,Power Law Deviation,0,0.3616652827641875
+golden_ratio_mult,valuation,Golden Ratio Multiplier,10.1,0.13260983755287942
+rainbow_position,valuation,Rainbow Chart Position,0,0.27915341082595435
+risk_metric,valuation,Bitcoin Risk Metric,0,-0.4416931783480913
+mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0,0.684577998188729
+pi_cycle_bottom,valuation,Pi Cycle Bottom,24.2,1.1719864488087415
+puell_multiple,miner,Puell Multiple,11.6,0.6558
 hash_ribbons,miner,Hash Ribbons,15,capitulation
 fee_share_anomaly,miner,Miner Fee Share %,19.4,0.7
-stock_to_flow_dev,miner,Stock-to-Flow Deviation,0,0.043517953459650684
+stock_to_flow_dev,miner,Stock-to-Flow Deviation,0,0.04288160546774703
 hashrate_pct_of_peak,miner,Hashrate (% of 365D high),27.3,78.9%
 difficulty_adjustment,miner,Difficulty Adjustment %,4.2,-7.18%
 fear_greed,sentiment,Fear & Greed Index,0,5
 google_trends_btc,sentiment,Google Trends: bitcoin,49.5,12
 google_trends_buy,sentiment,Google Trends: buy bitcoin,15.4,3
 google_trends_tax,sentiment,Google Trends: bitcoin tax,31.5,6
-funding_rate,sentiment,Funding Rate (aggregate),15.2,-0.0069
+funding_rate,sentiment,Funding Rate (aggregate),18,-0.0045
 open_interest,sentiment,Open Interest (USD),49.3,19.4564
-coinbase_premium,sentiment,Coinbase Premium,20.4,-0.1177
-deribit_pcr_inverse,sentiment,Deribit P/C (inverse),0.4,1.7903
-dvol_implied_vol,sentiment,BTC DVOL (30D IV),53.8,70.86
+coinbase_premium,sentiment,Coinbase Premium,18.7,-0.1383
+deribit_pcr_inverse,sentiment,Deribit P/C (inverse),0.9,1.4835
+dvol_implied_vol,sentiment,BTC DVOL (30D IV),58.9,73.83
 venue_spread,sentiment,Bybit-Binance Basis,0,0.0008
-futures_basis_3m,sentiment,3M Futures Basis,16.9,1.4%
-btc_dominance_inverse,rotation,BTC Dominance (inverse),60.1,55.14
-altcoin_season,rotation,Altcoin Season Index,93,76
-mstr_price,rotation,MSTR (Strategy),72,59.05
-coin_price,rotation,COIN (Coinbase),26,94.69
-ibit_aum,rotation,IBIT AUM Trajectory,28.9,$31.6B
+futures_basis_3m,sentiment,3M Futures Basis,16.2,1.1%
+btc_dominance_inverse,rotation,BTC Dominance (inverse),60.1,55.07
+altcoin_season,rotation,Altcoin Season Index,89.3,70
+mstr_price,rotation,MSTR (Strategy),71.1,56.76
+coin_price,rotation,COIN (Coinbase),25,90.3
+ibit_aum,rotation,IBIT AUM Trajectory,28.9,$31.3B
 au_btc_etf_aum,rotation,AU-listed BTC ETF AUM,65.4,A$383M
 etf_cumulative,rotation,Cumulative Spot ETF Holdings,51.1,$49751M
 etf_daily_30d,rotation,Spot ETF 30D Net Flow,3,$-4950M
 mstr_btc_added,rotation,MSTR Quarterly BTC Added,25.2,500 BTC
 dxy_inverse,macro,USD Index (inverse),4.1,125.1602
 m2_yoy,macro,M2 Money Supply YoY,55,5.893
-yield_curve,macro,2s10s Yield Curve,19.3,0.14
+yield_curve,macro,2s10s Yield Curve,21.5,0.17
 vix_inverse,macro,VIX (inverse),12.2,24.61
-sp500,macro,S&P 500,95.3,6985
-nasdaq100,macro,NASDAQ 100,95.2,25952
-gold_inverse,macro,Gold Spot (inverse),8.6,$3714/oz
+sp500,macro,S&P 500,94.2,6893
+nasdaq100,macro,NASDAQ 100,94.9,25728
+gold_inverse,macro,Gold Spot (inverse),8.6,$3721/oz
