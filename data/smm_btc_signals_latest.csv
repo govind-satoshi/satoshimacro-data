@@ -1,44 +1,44 @@
 key,tier,name,score_0_100,raw_reading
 four_year_cycle,timing,4-Year Halving Cycle,17,972 days post-halving
-drawdown_from_ath,timing,Drawdown from ATH,27.3,-62.7%
+drawdown_from_ath,timing,Drawdown from ATH,26.5,-63.5%
 days_since_ath,timing,Days Since ATH,26.3,492 days
-profitable_days,timing,Profitable Days (1Y),2.9,1.4%
-quarterly_return,timing,Quarterly Return (90D),5.3,-38.6%
-mayer_multiple,valuation,Mayer Multiple,6.8,0.7065079306852539
-pi_cycle_top,valuation,Pi Cycle Top,34.2,0.5052338532607569
-two_year_ma_mult,valuation,2-Year MA Multiplier,1.6,0.5332086596462547
-two_hundred_week_dist,valuation,200-Week MA Distance,0.1,0.6761719717305398
-power_law_deviation,valuation,Power Law Deviation,0.1,0.3674117084230793
-golden_ratio_mult,valuation,Golden Ratio Multiplier,11.9,0.13578899961287108
-rainbow_position,valuation,Rainbow Chart Position,0.1,0.2825764959937586
-risk_metric,valuation,Bitcoin Risk Metric,0.1,-0.43484700801248277
-mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.1,0.6966873306687549
-pi_cycle_bottom,valuation,Pi Cycle Bottom,24.2,1.1728172178256813
-puell_multiple,miner,Puell Multiple,13.5,0.6713
-hash_ribbons,miner,Hash Ribbons,15,
+profitable_days,timing,Profitable Days (1Y),1,0.3%
+quarterly_return,timing,Quarterly Return (90D),4.6,-39.9%
+mayer_multiple,valuation,Mayer Multiple,5.8,0.6923261051369008
+pi_cycle_top,valuation,Pi Cycle Top,34.2,0.505191990003592
+two_year_ma_mult,valuation,2-Year MA Multiplier,1.5,0.5224760008739017
+two_hundred_week_dist,valuation,200-Week MA Distance,0,0.6625583820632807
+power_law_deviation,valuation,Power Law Deviation,0,0.3600109868677001
+golden_ratio_mult,valuation,Golden Ratio Multiplier,10.4,0.13305902033725633
+rainbow_position,valuation,Rainbow Chart Position,0,0.2781578774158736
+risk_metric,valuation,Bitcoin Risk Metric,0,-0.4436842451682527
+mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0,0.6826606189124088
+pi_cycle_bottom,valuation,Pi Cycle Bottom,24.2,1.1727392023534366
+puell_multiple,miner,Puell Multiple,11.9,0.6578
+hash_ribbons,miner,Hash Ribbons,15,capitulation
 fee_share_anomaly,miner,Miner Fee Share %,,
-stock_to_flow_dev,miner,Stock-to-Flow Deviation,0.1,0.04366957679747108
-hashrate_pct_of_peak,miner,Hashrate (% of 365D high),21.1,76.7%
+stock_to_flow_dev,miner,Stock-to-Flow Deviation,0,0.04278994675055059
+hashrate_pct_of_peak,miner,Hashrate (% of 365D high),6.9,68.3%
 difficulty_adjustment,miner,Difficulty Adjustment %,4.2,-7.18%
-fear_greed,sentiment,Fear & Greed Index,0.6,8
+fear_greed,sentiment,Fear & Greed Index,1.7,10
 google_trends_btc,sentiment,Google Trends: bitcoin,49.5,12
 google_trends_buy,sentiment,Google Trends: buy bitcoin,15.4,3
 google_trends_tax,sentiment,Google Trends: bitcoin tax,31.5,6
-funding_rate,sentiment,Funding Rate (aggregate),27.4,0.0027
+funding_rate,sentiment,Funding Rate (aggregate),24.8,0.0011
 open_interest,sentiment,Open Interest (USD),50.1,20.004
-coinbase_premium,sentiment,Coinbase Premium,15.8,-0.1696
-deribit_pcr_inverse,sentiment,Deribit P/C (inverse),28.5,0.7745
-dvol_implied_vol,sentiment,BTC DVOL (30D IV),46.8,66.78
+coinbase_premium,sentiment,Coinbase Premium,20.4,-0.1186
+deribit_pcr_inverse,sentiment,Deribit P/C (inverse),46.8,0.6776
+dvol_implied_vol,sentiment,BTC DVOL (30D IV),46.4,66.55
 venue_spread,sentiment,Bybit-Binance Basis,2.4,0.0384
-futures_basis_3m,sentiment,3M Futures Basis,20.1,2.3%
-btc_dominance_inverse,rotation,BTC Dominance (inverse),61.4,54.44
-altcoin_season,rotation,Altcoin Season Index,89.2,70
+futures_basis_3m,sentiment,3M Futures Basis,19.8,2.2%
+btc_dominance_inverse,rotation,BTC Dominance (inverse),61.4,54.41
+altcoin_season,rotation,Altcoin Season Index,87.4,68
 mstr_price,rotation,MSTR (Strategy),71.9,58.8
 coin_price,rotation,COIN (Coinbase),25.7,92.87
-ibit_aum,rotation,IBIT AUM Trajectory,28.8,$31.4B
+ibit_aum,rotation,IBIT AUM Trajectory,28.8,$31.3B
 au_btc_etf_aum,rotation,AU-listed BTC ETF AUM,65.2,A$383M
-etf_cumulative,rotation,Cumulative Spot ETF Holdings,50.2,$49195M
-etf_daily_30d,rotation,Spot ETF 30D Net Flow,3.2,$-4968M
+etf_cumulative,rotation,Cumulative Spot ETF Holdings,50.2,$49125M
+etf_daily_30d,rotation,Spot ETF 30D Net Flow,3.1,$-5037M
 mstr_btc_added,rotation,MSTR Quarterly BTC Added,25.2,500 BTC
 dxy_inverse,macro,USD Index (inverse),4.2,125.1602
 m2_yoy,macro,M2 Money Supply YoY,54.9,5.893
@@ -46,4 +46,4 @@ yield_curve,macro,2s10s Yield Curve,22.8,0.18
 vix_inverse,macro,VIX (inverse),13.8,23.77
 sp500,macro,S&P 500,95.7,7197
 nasdaq100,macro,NASDAQ 100,96.1,27406
-gold_inverse,macro,Gold Spot (inverse),8.6,$3708/oz
+gold_inverse,macro,Gold Spot (inverse),8.9,$3667/oz
