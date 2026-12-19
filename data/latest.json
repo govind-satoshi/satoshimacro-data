@@ -3,34 +3,34 @@
   "url": "https://satoshimacro.com",
   "license": "CC-BY-4.0",
   "attribution": "Data: SatoshiMacro (https://satoshimacro.com)",
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "smm_btc": {
-    "date": "2026-12-18",
-    "score": 19.6,
+    "date": "2026-12-19",
+    "score": 20,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model/"
   },
   "smm_eth": {
-    "date": "2026-12-18",
-    "score": 24.2,
+    "date": "2026-12-19",
+    "score": 26,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model-eth/"
   },
   "altcoin_season": {
-    "date": "2026-12-18",
-    "index": 68,
+    "date": "2026-12-19",
+    "index": 70,
     "classification": "Lean alt",
     "page": "https://satoshimacro.com/tools/crypto/cycle-indicators/altcoin-season-index/"
   },
   "mstr_mnav": {
-    "date": "2026-12-17",
-    "mnav": 0.6767,
+    "date": "2026-12-18",
+    "mnav": 0.667,
     "btc_holdings": 853500,
     "page": "https://satoshimacro.com/tools/crypto/treasuries/mstr-mnav/"
   },
   "bmnr_mnav": {
-    "date": "2026-12-17",
-    "mnav": 0.8707,
+    "date": "2026-12-18",
+    "mnav": 0.8366,
     "eth_holdings": 6109405,
     "page": "https://satoshimacro.com/tools/crypto/treasuries/bmnr-mnav/"
   },
