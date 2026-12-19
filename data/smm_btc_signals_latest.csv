@@ -1,38 +1,38 @@
 key,tier,name,score_0_100,raw_reading
 four_year_cycle,timing,4-Year Halving Cycle,16.8,973 days post-halving
-drawdown_from_ath,timing,Drawdown from ATH,28.7,-61.3%
+drawdown_from_ath,timing,Drawdown from ATH,28.8,-61.2%
 days_since_ath,timing,Days Since ATH,26.2,493 days
 profitable_days,timing,Profitable Days (1Y),4.9,3.3%
-quarterly_return,timing,Quarterly Return (90D),6.3,-36.3%
-mayer_multiple,valuation,Mayer Multiple,9,0.7345844298440198
-pi_cycle_top,valuation,Pi Cycle Top,34.1,0.5045639285776431
-two_year_ma_mult,valuation,2-Year MA Multiplier,1.9,0.5543345783139452
-two_hundred_week_dist,valuation,200-Week MA Distance,0.3,0.7021663020904232
-power_law_deviation,valuation,Power Law Deviation,0.2,0.3812934928580491
-golden_ratio_mult,valuation,Golden Ratio Multiplier,14.5,0.1412873564415566
-rainbow_position,valuation,Rainbow Chart Position,0.2,0.2906296968409312
-risk_metric,valuation,Bitcoin Risk Metric,0.2,-0.41874060631813753
-mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.3,0.7234197078452488
-pi_cycle_bottom,valuation,Pi Cycle Bottom,24.3,1.1732517409279195
-puell_multiple,miner,Puell Multiple,16.8,0.6983
+quarterly_return,timing,Quarterly Return (90D),6.4,-36.1%
+mayer_multiple,valuation,Mayer Multiple,9.2,0.7359775402882159
+pi_cycle_top,valuation,Pi Cycle Top,34.1,0.5045680471664239
+two_year_ma_mult,valuation,2-Year MA Multiplier,1.9,0.5553889321001229
+two_hundred_week_dist,valuation,200-Week MA Distance,0.3,0.703502179564486
+power_law_deviation,valuation,Power Law Deviation,0.2,0.3820192717371715
+golden_ratio_mult,valuation,Golden Ratio Multiplier,14.7,0.14155574815378585
+rainbow_position,valuation,Rainbow Chart Position,0.2,0.2910426361652729
+risk_metric,valuation,Bitcoin Risk Metric,0.2,-0.4179147276694542
+mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.3,0.7247960284607214
+pi_cycle_bottom,valuation,Pi Cycle Bottom,24.3,1.1732594107640837
+puell_multiple,miner,Puell Multiple,16.9,0.6997
 hash_ribbons,miner,Hash Ribbons,15,capitulation
 fee_share_anomaly,miner,Miner Fee Share %,,
-stock_to_flow_dev,miner,Stock-to-Flow Deviation,0.2,0.04535646444320856
+stock_to_flow_dev,miner,Stock-to-Flow Deviation,0.2,0.04544279889302516
 hashrate_pct_of_peak,miner,Hashrate (% of 365D high),3.3,63.5%
 difficulty_adjustment,miner,Difficulty Adjustment %,4.2,-7.18%
 fear_greed,sentiment,Fear & Greed Index,4.1,12
 google_trends_btc,sentiment,Google Trends: bitcoin,49.5,12
 google_trends_buy,sentiment,Google Trends: buy bitcoin,15.4,3
 google_trends_tax,sentiment,Google Trends: bitcoin tax,31.5,6
-funding_rate,sentiment,Funding Rate (aggregate),28.6,0.0034
-open_interest,sentiment,Open Interest (USD),50.1,20.004
-coinbase_premium,sentiment,Coinbase Premium,28.8,-0.0517
-deribit_pcr_inverse,sentiment,Deribit P/C (inverse),5.6,1.1419
-dvol_implied_vol,sentiment,BTC DVOL (30D IV),46.4,66.51
+funding_rate,sentiment,Funding Rate (aggregate),28.2,0.0031
+open_interest,sentiment,Open Interest (USD),47.4,18.1042
+coinbase_premium,sentiment,Coinbase Premium,27,-0.0698
+deribit_pcr_inverse,sentiment,Deribit P/C (inverse),97.9,0.4424
+dvol_implied_vol,sentiment,BTC DVOL (30D IV),47.1,66.94
 venue_spread,sentiment,Bybit-Binance Basis,20.7,0.182
-futures_basis_3m,sentiment,3M Futures Basis,21.8,2.7%
-btc_dominance_inverse,rotation,BTC Dominance (inverse),61.4,54.16
-altcoin_season,rotation,Altcoin Season Index,92.9,76
+futures_basis_3m,sentiment,3M Futures Basis,22.3,2.9%
+btc_dominance_inverse,rotation,BTC Dominance (inverse),61.4,54.19
+altcoin_season,rotation,Altcoin Season Index,84.5,66
 mstr_price,rotation,MSTR (Strategy),72,59.15
 coin_price,rotation,COIN (Coinbase),26,93.67
 ibit_aum,rotation,IBIT AUM Trajectory,28.7,$32.0B
@@ -42,7 +42,7 @@ etf_daily_30d,rotation,Spot ETF 30D Net Flow,5.5,$-4442M
 mstr_btc_added,rotation,MSTR Quarterly BTC Added,25.2,500 BTC
 dxy_inverse,macro,USD Index (inverse),4.2,125.1602
 m2_yoy,macro,M2 Money Supply YoY,54.9,5.893
-yield_curve,macro,2s10s Yield Curve,22.8,0.18
+yield_curve,macro,2s10s Yield Curve,21.5,0.17
 vix_inverse,macro,VIX (inverse),24.6,20.38
 sp500,macro,S&P 500,96,7301
 nasdaq100,macro,NASDAQ 100,96.3,27827
