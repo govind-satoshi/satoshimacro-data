@@ -1,38 +1,38 @@
 key,tier,name,score_0_100,raw_reading
 four_year_cycle,timing,4-Year Halving Cycle,16.3,975 days post-halving
-drawdown_from_ath,timing,Drawdown from ATH,28,-62.0%
+drawdown_from_ath,timing,Drawdown from ATH,27,-63.0%
 days_since_ath,timing,Days Since ATH,26.1,495 days
-profitable_days,timing,Profitable Days (1Y),3.9,2.2%
-quarterly_return,timing,Quarterly Return (90D),4.1,-41.1%
-mayer_multiple,valuation,Mayer Multiple,8.1,0.7226696766027388
-pi_cycle_top,valuation,Pi Cycle Top,33.8,0.5031564073804079
-two_year_ma_mult,valuation,2-Year MA Multiplier,1.8,0.545321980972066
-two_hundred_week_dist,valuation,200-Week MA Distance,0.2,0.689184210042345
-power_law_deviation,valuation,Power Law Deviation,0.1,0.37376031857994574
-golden_ratio_mult,valuation,Golden Ratio Multiplier,13.7,0.13925850269425083
-rainbow_position,valuation,Rainbow Chart Position,0.1,0.28629659563677445
-risk_metric,valuation,Bitcoin Risk Metric,0.1,-0.42740680872645115
-mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.2,0.7099454807902379
-pi_cycle_bottom,valuation,Pi Cycle Bottom,24.4,1.174183451899707
-puell_multiple,miner,Puell Multiple,15.4,0.688
-hash_ribbons,miner,Hash Ribbons,15,
+profitable_days,timing,Profitable Days (1Y),2.9,1.4%
+quarterly_return,timing,Quarterly Return (90D),3.3,-42.7%
+mayer_multiple,valuation,Mayer Multiple,6.5,0.7030728825886456
+pi_cycle_top,valuation,Pi Cycle Top,33.7,0.5030982919399504
+two_year_ma_mult,valuation,2-Year MA Multiplier,1.6,0.5304929806435039
+two_hundred_week_dist,valuation,200-Week MA Distance,0.1,0.6704385006178637
+power_law_deviation,valuation,Power Law Deviation,0.1,0.3635892219552842
+golden_ratio_mult,valuation,Golden Ratio Multiplier,11.7,0.13547621139833987
+rainbow_position,valuation,Rainbow Chart Position,0.1,0.2803055003735302
+risk_metric,valuation,Bitcoin Risk Metric,0.1,-0.4393889992529396
+mvrv_z_proxy,valuation,MVRV Z-Score (4Y MA proxy),0.1,0.6906349548845133
+pi_cycle_bottom,valuation,Pi Cycle Bottom,24.3,1.1740754220459353
+puell_multiple,miner,Puell Multiple,13.2,0.6693
+hash_ribbons,miner,Hash Ribbons,15,capitulation
 fee_share_anomaly,miner,Miner Fee Share %,,
-stock_to_flow_dev,miner,Stock-to-Flow Deviation,0.2,0.04453284431930852
-hashrate_pct_of_peak,miner,Hashrate (% of 365D high),11.2,71.9%
+stock_to_flow_dev,miner,Stock-to-Flow Deviation,0.1,0.04332097714126348
+hashrate_pct_of_peak,miner,Hashrate (% of 365D high),13,73.0%
 difficulty_adjustment,miner,Difficulty Adjustment %,4.2,-7.18%
 fear_greed,sentiment,Fear & Greed Index,6.5,14
 google_trends_btc,sentiment,Google Trends: bitcoin,49.4,12
 google_trends_buy,sentiment,Google Trends: buy bitcoin,15.4,3
 google_trends_tax,sentiment,Google Trends: bitcoin tax,31.5,6
-funding_rate,sentiment,Funding Rate (aggregate),26.8,0.0023
+funding_rate,sentiment,Funding Rate (aggregate),27.4,0.0027
 open_interest,sentiment,Open Interest (USD),52.4,21.4802
-coinbase_premium,sentiment,Coinbase Premium,24.4,-0.0916
-deribit_pcr_inverse,sentiment,Deribit P/C (inverse),48.4,0.665
-dvol_implied_vol,sentiment,BTC DVOL (30D IV),52.4,70.01
+coinbase_premium,sentiment,Coinbase Premium,23.3,-0.0935
+deribit_pcr_inverse,sentiment,Deribit P/C (inverse),13.5,0.9849
+dvol_implied_vol,sentiment,BTC DVOL (30D IV),50.1,68.75
 venue_spread,sentiment,Bybit-Binance Basis,5.3,0.0736
-futures_basis_3m,sentiment,3M Futures Basis,21.4,2.6%
-btc_dominance_inverse,rotation,BTC Dominance (inverse),61.5,54.42
-altcoin_season,rotation,Altcoin Season Index,76.2,58
+futures_basis_3m,sentiment,3M Futures Basis,20.8,2.5%
+btc_dominance_inverse,rotation,BTC Dominance (inverse),61.5,54.29
+altcoin_season,rotation,Altcoin Season Index,89.2,70
 mstr_price,rotation,MSTR (Strategy),71.9,59.15
 coin_price,rotation,COIN (Coinbase),26,93.67
 ibit_aum,rotation,IBIT AUM Trajectory,28.7,$32.0B
@@ -46,4 +46,4 @@ yield_curve,macro,2s10s Yield Curve,21.5,0.17
 vix_inverse,macro,VIX (inverse),24.7,20.38
 sp500,macro,S&P 500,96,7301
 nasdaq100,macro,NASDAQ 100,96.2,27827
-gold_inverse,macro,Gold Spot (inverse),8.9,$3678/oz
+gold_inverse,macro,Gold Spot (inverse),9,$3662/oz
