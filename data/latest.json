@@ -6,13 +6,13 @@
   "generated": "2026-12-25",
   "smm_btc": {
     "date": "2026-12-25",
-    "score": 22.6,
+    "score": 21.9,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model/"
   },
   "smm_eth": {
     "date": "2026-12-25",
-    "score": 24.7,
+    "score": 25.8,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model-eth/"
   },
@@ -24,7 +24,7 @@
   },
   "mstr_mnav": {
     "date": "2026-12-24",
-    "mnav": 0.7063,
+    "mnav": 0.7062,
     "btc_holdings": 855000,
     "page": "https://satoshimacro.com/tools/crypto/treasuries/mstr-mnav/"
   },
