@@ -35,7 +35,7 @@ Daily Bitcoin and Ethereum cycle scores from the SatoshiMacro Model (a 48-signal
 
 Source and live charts: [satoshimacro.com](https://satoshimacro.com/). Methodology: [SatoshiMacro Model](https://satoshimacro.com/tools/crypto/satoshimacro-model/).
 
-Latest reading (2026-12-27): Bitcoin SMM **20.9** (Accumulation), Ethereum SMM **25.3** (Accumulation), Altcoin Season Index **36** (Lean BTC).
+Latest reading (2026-12-27): Bitcoin SMM **21.5** (Accumulation), Ethereum SMM **27.9** (Accumulation), Altcoin Season Index **40** (Lean BTC).
 
 ## Files
 
