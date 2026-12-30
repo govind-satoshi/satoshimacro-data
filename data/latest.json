@@ -6,31 +6,31 @@
   "generated": "2026-12-30",
   "smm_btc": {
     "date": "2026-12-30",
-    "score": 21,
+    "score": 20.9,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model/"
   },
   "smm_eth": {
     "date": "2026-12-30",
-    "score": 26,
+    "score": 26.1,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model-eth/"
   },
   "altcoin_season": {
     "date": "2026-12-30",
-    "index": 42,
+    "index": 44,
     "classification": "Lean BTC",
     "page": "https://satoshimacro.com/tools/crypto/cycle-indicators/altcoin-season-index/"
   },
   "mstr_mnav": {
     "date": "2026-12-29",
-    "mnav": 0.6946,
+    "mnav": 0.6945,
     "btc_holdings": 855000,
     "page": "https://satoshimacro.com/tools/crypto/treasuries/mstr-mnav/"
   },
   "bmnr_mnav": {
     "date": "2026-12-29",
-    "mnav": 0.8328,
+    "mnav": 0.8326,
     "eth_holdings": 6117059,
     "page": "https://satoshimacro.com/tools/crypto/treasuries/bmnr-mnav/"
   },
