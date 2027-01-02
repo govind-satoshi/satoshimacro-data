@@ -6,19 +6,19 @@
   "generated": "2027-01-02",
   "smm_btc": {
     "date": "2027-01-02",
-    "score": 20.3,
+    "score": 20.4,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model/"
   },
   "smm_eth": {
     "date": "2027-01-02",
-    "score": 25.1,
+    "score": 25,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model-eth/"
   },
   "altcoin_season": {
     "date": "2027-01-02",
-    "index": 38,
+    "index": 40,
     "classification": "Lean BTC",
     "page": "https://satoshimacro.com/tools/crypto/cycle-indicators/altcoin-season-index/"
   },
