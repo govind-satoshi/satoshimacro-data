@@ -3,22 +3,22 @@
   "url": "https://satoshimacro.com",
   "license": "CC-BY-4.0",
   "attribution": "Data: SatoshiMacro (https://satoshimacro.com)",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "smm_btc": {
-    "date": "2027-01-01",
-    "score": 22.1,
+    "date": "2027-01-02",
+    "score": 20.3,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model/"
   },
   "smm_eth": {
-    "date": "2027-01-01",
-    "score": 27.6,
+    "date": "2027-01-02",
+    "score": 25.1,
     "zone": "Accumulation",
     "page": "https://satoshimacro.com/tools/crypto/satoshimacro-model-eth/"
   },
   "altcoin_season": {
-    "date": "2027-01-01",
-    "index": 42,
+    "date": "2027-01-02",
+    "index": 38,
     "classification": "Lean BTC",
     "page": "https://satoshimacro.com/tools/crypto/cycle-indicators/altcoin-season-index/"
   },
